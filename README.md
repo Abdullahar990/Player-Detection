@@ -2,7 +2,7 @@
 
 YOLOv8n fine-tuned for 50 epochs at 640 px to detect cricket players.
 
-**More:** https://portfolio-zeta-flame-50.vercel.app/notebooks
+**More:** https://m-abdullah-ab.vercel.app/notebooks
 
 ## Run it
 
